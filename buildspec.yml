@@ -3,12 +3,12 @@ version: 0.2
 phases:
   install:
     runtime-versions:
-      nodejs: 16 
+      nodejs: 18 
     commands:
       - echo Start
 
       - echo Install Serverless
-      - npm install -g serverless
+      - npm install -g serverless@3
   pre_build:
     commands:
       - echo Install Source NPM Dependencies
